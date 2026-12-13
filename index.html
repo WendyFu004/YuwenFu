@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b0b0d">
-  <meta name="description" content="Yuwen Fu — Senior Technical Artist at Ubisoft Montréal. Character pipelines, technical validation, performance optimization and production tools.">
+  <meta name="description" content="Yuwen Fu — Technical Artist at Ubisoft Montréal. Character pipelines, technical validation, performance optimization and production tools.">
   <title>Yuwen Fu — Technical Artist</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23111518'/><text x='50' y='66' font-family='Arial,sans-serif' font-size='46' font-weight='700' text-anchor='middle' fill='%23b4ff75'>YF</text></svg>">
   <link rel="preload" href="./assets/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -12,26 +12,27 @@
   <link rel="stylesheet" href="./assets/css/site.css">
 </head>
 <body>
+<!-- Page text, lists and image paths come from assets/js/content.js. Edit them there or with the editor (add ?edit to the URL). -->
 <main>
   <aside class="sidebar" data-sidebar>
     <div class="sidebar-info">
-      <figure class="avatar-box profile-avatar"><img src="./assets/images/profile/portrait.jpg" alt="Yuwen Fu" class="profile-photo"><span class="avatar-monogram">YF</span></figure>
+      <figure class="avatar-box profile-avatar"><img src="" alt="" class="profile-photo image-missing" id="profile-photo"><span class="avatar-monogram" id="profile-monogram"></span></figure>
       <div class="info-content">
-        <h1 class="name"><span class="sidebar-name-zh">Yuwen Fu</span></h1>
-        <p class="title" data-i18n="role">高级技术美术</p>
+        <h1 class="name"><span class="sidebar-name-zh" data-profile="name"></span></h1>
+        <p class="title" data-profile="role"></p>
       </div>
-      <button class="info_more-btn" data-sidebar-btn><span data-i18n="showContacts">联系方式</span><ion-icon name="chevron-down"></ion-icon></button>
+      <button class="info_more-btn" data-sidebar-btn><span data-i18n="showContacts"></span><ion-icon name="chevron-down"></ion-icon></button>
     </div>
     <div class="sidebar-info_more">
       <div class="separator"></div>
       <div class="sidebar-actions">
-        <a class="resume-download" href="./resume-zh.pdf" data-resume-download download><ion-icon name="download-outline"></ion-icon><span data-i18n="downloadResume">下载简历 PDF</span></a>
-        <div class="sidebar-social"><a href="https://wendyfu1.artstation.com/" target="_blank" rel="noopener noreferrer" class="profile-link">ArtStation ↗</a></div>
+        <a class="resume-download" href="#" data-resume-download download><ion-icon name="download-outline"></ion-icon><span data-i18n="downloadResume"></span></a>
+        <div class="sidebar-social" data-profile-links></div>
       </div>
       <div class="separator"></div>
       <ul class="contacts-list">
-        <li class="contact-item"><div class="icon-box"><ion-icon name="mail-outline"></ion-icon></div><div class="contact-info"><p class="contact-title" data-i18n="email">邮箱</p><a href="mailto:fuyuwendy@gmail.com" class="contact-link">fuyuwendy@gmail.com</a></div></li>
-        <li class="contact-item"><div class="icon-box"><ion-icon name="location-outline"></ion-icon></div><div class="contact-info"><p class="contact-title" data-i18n="location">所在地</p><p class="contact-link" data-i18n="locationValue">加拿大 · 蒙特利尔</p></div></li>
+        <li class="contact-item"><div class="icon-box"><ion-icon name="mail-outline"></ion-icon></div><div class="contact-info"><p class="contact-title" data-i18n="email"></p><a href="#" class="contact-link" data-profile="email"></a></div></li>
+        <li class="contact-item"><div class="icon-box"><ion-icon name="location-outline"></ion-icon></div><div class="contact-info"><p class="contact-title" data-i18n="location"></p><p class="contact-link" data-profile="location"></p></div></li>
       </ul>
     </div>
   </aside>
@@ -39,9 +40,9 @@
   <div class="main-content">
     <nav class="navbar" aria-label="Main navigation">
       <ul class="navbar-list">
-        <li class="navbar-item"><button class="navbar-link active" data-nav-link data-page-target="resume" data-i18n="navResume">履历</button></li>
-        <li class="navbar-item"><button class="navbar-link" data-nav-link data-page-target="portfolio" data-i18n="navPortfolio">作品集</button></li>
-        <li class="navbar-item"><button class="navbar-link" data-nav-link data-page-target="contact" data-i18n="navContact">联系</button></li>
+        <li class="navbar-item"><button class="navbar-link active" data-nav-link data-page-target="resume" data-i18n="navResume"></button></li>
+        <li class="navbar-item"><button class="navbar-link" data-nav-link data-page-target="portfolio" data-i18n="navPortfolio"></button></li>
+        <li class="navbar-item"><button class="navbar-link" data-nav-link data-page-target="contact" data-i18n="navContact"></button></li>
         <li class="navbar-item"><button class="language-toggle" id="language-toggle" aria-label="Switch language">EN</button></li>
       </ul>
     </nav>
@@ -50,76 +51,53 @@
       <section class="skill-matrix">
         <div class="skill-groups">
           <section class="skill-group dual-skill-group">
-            <div class="compact-skill-set"><h4 class="skill-group-title"><strong data-i18n="engines">引擎</strong></h4><ul class="skill-grid"><li>Anvil</li><li>Unity</li><li>Unreal</li></ul></div>
-            <div class="compact-skill-set"><h4 class="skill-group-title"><strong data-i18n="programming">编程</strong></h4><ul class="skill-grid"><li>Python</li><li>C#</li><li>C++</li><li>C</li><li>MaxScript</li><li>JavaScript</li><li>SQL</li><li>Java</li></ul></div>
+            <div class="compact-skill-set"><h4 class="skill-group-title"><strong data-i18n="engines"></strong></h4><ul class="skill-grid" id="skills-engines"></ul></div>
+            <div class="compact-skill-set"><h4 class="skill-group-title"><strong data-i18n="programming"></strong></h4><ul class="skill-grid" id="skills-programming"></ul></div>
           </section>
-          <section class="skill-group specialty-group"><h4 class="skill-group-title"><strong data-i18n="specialties">专项技能</strong></h4><ul class="skill-grid">
-            <li class="skill-long" data-i18n="characterPipeline">角色管线</li><li class="skill-short" data-i18n="assetValidation">资产验证</li><li class="skill-long" data-i18n="customizationSystem">角色定制系统（MTX）</li><li class="skill-medium" data-i18n="perfOptimization">性能优化</li><li class="skill-long skill-compact-mobile" data-i18n="toolDev">生产工具与脚本开发</li><li class="skill-long skill-compact-mobile" data-i18n="mapReview">地图技术审查</li><li class="skill-medium" data-i18n="engineIntegration">引擎资产集成</li><li class="skill-medium" data-i18n="documentation">技术文档</li><li class="skill-long skill-compact-mobile" data-i18n="training">培训与指导</li><li class="skill-long skill-compact-mobile" data-i18n="crossTeam">跨部门协作</li>
-          </ul></section>
+          <section class="skill-group specialty-group"><h4 class="skill-group-title"><strong data-i18n="specialties"></strong></h4><ul class="skill-grid" id="skills-specialties"></ul></section>
         </div>
       </section>
 
       <section class="timeline experience-section">
-        <div class="section-heading"><div class="icon-box"><ion-icon name="briefcase-outline"></ion-icon></div><h3 class="h3" data-i18n="experienceHeading">工作经历</h3><span class="section-index">02</span></div>
-        <ol class="timeline-list">
-          <li class="timeline-item current-role"><div class="timeline-date"><span data-i18n="present">至今</span><span>FEB 2023</span></div><div class="timeline-body"><div class="timeline-title-row"><img class="ubisoft-logo" src="./assets/images/experience/Ubisoft-Logo-White.png" alt="Ubisoft logo"><h4 class="h4 timeline-item-title" data-i18n="seniorTA">高级技术美术</h4></div><p class="company-line">FOR HONOR <span>·</span> UBISOFT <span>·</span> MONTRÉAL</p><ul class="experience-points" data-i18n-html="forHonorExperience"></ul></div><figure class="experience-art"><img src="./assets/images/experience/ForHonor.jpg" alt="For Honor project artwork"><figcaption>FOR HONOR</figcaption></figure></li>
-          <li class="timeline-item"><div class="timeline-date"><span>FEB 2023</span><span>JUL 2022</span></div><div class="timeline-body"><div class="timeline-title-row"><img class="ubisoft-logo" src="./assets/images/experience/Ubisoft-Logo-White.png" alt="Ubisoft logo"><h4 class="h4 timeline-item-title" data-i18n="seniorTA">高级技术美术</h4></div><p class="company-line">ROLLER CHAMPIONS <span>·</span> UBISOFT <span>·</span> MONTRÉAL</p><ul class="experience-points" data-i18n-html="rollerExperience"></ul></div><figure class="experience-art"><img src="./assets/images/experience/RollerChampion.jpg" alt="Roller Champions project artwork"><figcaption>ROLLER CHAMPIONS</figcaption></figure></li>
-          <li class="timeline-item no-experience-art"><div class="timeline-date"><span>JUN 2021</span><span>JAN 2021</span></div><div class="timeline-body"><h4 class="h4 timeline-item-title" data-i18n="softwareIntern">初级软件工程师（实习）</h4><p class="company-line">HORNETLABS TECHNOLOGY INC. <span>·</span> SURREY, BC</p><ul class="experience-points" data-i18n-html="hornetlabsExperience"></ul></div></li>
-        </ol>
+        <div class="section-heading"><div class="icon-box"><ion-icon name="briefcase-outline"></ion-icon></div><h3 class="h3" data-i18n="experienceHeading"></h3><span class="section-index">02</span></div>
+        <ol class="timeline-list" id="experience-list"></ol>
       </section>
 
       <section class="timeline experience-section education-section">
-        <div class="section-heading"><div class="icon-box"><ion-icon name="school-outline"></ion-icon></div><h3 class="h3" data-i18n="educationHeading">教育经历</h3><span class="section-index">03</span></div>
-        <ol class="timeline-list">
-          <li class="timeline-item no-experience-art"><div class="timeline-date"><span>MAY 2022</span><span>SEP 2017</span></div><div class="timeline-body"><h4 class="h4 timeline-item-title" data-i18n="bachelorDegree">计算机科学学士 · 计算机游戏方向</h4><p class="company-line">CONCORDIA UNIVERSITY <span>·</span> MONTRÉAL, QC</p></div></li>
-          <li class="timeline-item no-experience-art"><div class="timeline-date"><span>APR 2020</span><span>JUN 2019</span></div><div class="timeline-body"><h4 class="h4 timeline-item-title" data-i18n="cgDiploma">文凭 · 3D 高级计算机图形</h4><p class="company-line">THESTAR COLLEGE <span>·</span> MONTRÉAL, QC</p></div></li>
-        </ol>
+        <div class="section-heading"><div class="icon-box"><ion-icon name="school-outline"></ion-icon></div><h3 class="h3" data-i18n="educationHeading"></h3><span class="section-index">03</span></div>
+        <ol class="timeline-list" id="education-list"></ol>
       </section>
-      <section class="awards-section">
-        <div class="section-heading award-heading"><div class="icon-box"><ion-icon name="ribbon-outline"></ion-icon></div><h3 class="h3" data-i18n="awardsHeading">荣誉与认证</h3></div>
-        <ul class="awards-list">
-          <li class="award-item"><time class="award-date" data-i18n="awardDateGameCert">2021.03</time><div class="award-detail"><strong data-i18n="awardGameCert">育碧 Game Creators Odyssey 第一、二幕游戏证书</strong></div></li>
-        </ul>
+      <section class="awards-section" id="awards-section">
+        <div class="section-heading award-heading"><div class="icon-box"><ion-icon name="ribbon-outline"></ion-icon></div><h3 class="h3" data-i18n="awardsHeading"></h3></div>
+        <ul class="awards-list" id="awards-list"></ul>
       </section>
-      <section class="additional-tools">
-        <h3 class="additional-tools-title" data-i18n="otherTools">其他软件工具</h3>
-        <ul class="additional-tools-list"><li>3ds Max</li><li>Maya</li><li>ZBrush</li><li>Substance</li><li>Photoshop</li><li>Marvelous Designer</li><li>Perforce</li><li>Jira</li><li>Miro</li><li>OpenGL</li><li>HTML / CSS</li><li>Linux</li></ul>
+      <section class="additional-tools" id="tools-section">
+        <h3 class="additional-tools-title" data-i18n="otherTools"></h3>
+        <ul class="additional-tools-list" id="skills-tools"></ul>
       </section>
     </article>
 
     <article class="portfolio" data-page="portfolio">
-      <header class="portfolio-heading"><p class="eyebrow">TECHNICAL ART <span>·</span> PIPELINES <span>·</span> TOOLS</p><h2 class="h2 article-title" data-i18n-html="portfolioTitle">作品集 <span>/</span> Portfolio</h2></header>
+      <header class="portfolio-heading"><p class="eyebrow" id="portfolio-eyebrow"></p><h2 class="h2 article-title" data-i18n-html="portfolioTitle"></h2></header>
       <section class="projects">
-        <div class="portfolio-intro"><h3 class="h3" data-i18n="publicWork">个人作品</h3><p data-i18n="publicNote">精选技术美术与个人项目</p></div>
-        <ul class="filter-list">
-          <li class="filter-item"><button class="active" data-filter-btn data-category-filter="all" data-i18n="all">全部</button></li>
-          <li class="filter-item"><button data-filter-btn data-category-filter="personal" data-i18n="personalProjects">个人项目</button></li>
-          <li class="filter-item"><button data-filter-btn data-category-filter="notes" data-i18n="techNotes">技术文章</button></li>
-        </ul>
+        <div class="portfolio-intro"><h3 class="h3" data-i18n="publicWork"></h3><p data-i18n="publicNote"></p></div>
+        <ul class="filter-list" id="portfolio-filters"></ul>
         <ul class="project-list" id="public-projects"></ul>
 
-        <section class="nda-section">
-          <div class="portfolio-intro nda-intro"><div><span class="nda-kicker">NDA / PRIVATE</span><h3 class="h3" data-i18n="ndaWork">NDA 项目</h3></div></div>
-          <ul class="nda-grid" id="nda-gallery">
-            <li class="nda-card">
-              <figure class="nda-thumb"><img src="./assets/images/experience/ForHonor.jpg" alt="For Honor project artwork" loading="lazy"><span class="nda-lock"><ion-icon name="lock-closed-outline"></ion-icon><b>NDA</b></span><figcaption class="nda-name" data-i18n="ndaProject01">荣耀战魂</figcaption></figure>
-            </li>
-            <li class="nda-card">
-              <figure class="nda-thumb"><img src="./assets/images/experience/RollerChampion.jpg" alt="Roller Champions project artwork" loading="lazy"><span class="nda-lock"><ion-icon name="lock-closed-outline"></ion-icon><b>NDA</b></span><figcaption class="nda-name" data-i18n="ndaProject02">Roller Champions</figcaption></figure>
-            </li>
-          </ul>
+        <section class="nda-section" id="nda-section">
+          <div class="portfolio-intro nda-intro"><div><span class="nda-kicker">NDA / PRIVATE</span><h3 class="h3" data-i18n="ndaWork"></h3></div></div>
+          <ul class="nda-grid" id="nda-gallery"></ul>
         </section>
       </section>
-
     </article>
 
     <article class="contact" data-page="contact">
-      <header><p class="eyebrow">CONTACT <span>·</span> LINKS <span>·</span> RESUME</p><h2 class="h2 article-title" data-i18n="contactTitle">联系与资料</h2></header>
+      <header><p class="eyebrow">CONTACT <span>·</span> LINKS <span>·</span> RESUME</p><h2 class="h2 article-title" data-i18n="contactTitle"></h2></header>
       <section class="contact-grid">
-        <a class="contact-card resume-card" href="./resume-zh.pdf" data-resume-download download><span class="contact-icon"><ion-icon name="document-text-outline"></ion-icon></span><span class="contact-label" data-i18n="resumeFile">简历文件</span><strong data-i18n="downloadResume">下载简历 PDF</strong><span class="contact-arrow">↓</span></a>
-        <div class="contact-card email-card"><span class="contact-icon"><ion-icon name="mail-outline"></ion-icon></span><span class="contact-label" data-i18n="email">邮箱</span><div class="email-copy-row"><a href="mailto:fuyuwendy@gmail.com"><strong>fuyuwendy@gmail.com</strong></a><button class="copy-email" type="button" data-copy-email aria-label="Copy email" title="Copy email"><ion-icon name="copy-outline"></ion-icon></button></div></div>
-        <div class="contact-card wechat-card"><span class="contact-icon"><ion-icon name="chatbubble-ellipses-outline"></ion-icon></span><span class="contact-label">WECHAT</span><strong data-i18n="wechatTitle">微信二维码</strong><figure class="wechat-qr"><img src="./assets/images/contact/wechat-qr.png" alt="WeChat QR code"><span data-i18n="wechatQrPending">二维码图片待补</span></figure></div>
-        <div class="contact-card social-card"><span class="contact-icon"><ion-icon name="link-outline"></ion-icon></span><span class="contact-label">SOCIAL</span><div class="social-destinations"><a href="https://wendyfu1.artstation.com/" target="_blank" rel="noopener noreferrer" class="profile-link">ArtStation <span>↗</span></a></div><small data-i18n="profileLabel">Yuwen Fu</small></div>
+        <a class="contact-card resume-card" href="#" data-resume-download download><span class="contact-icon"><ion-icon name="document-text-outline"></ion-icon></span><span class="contact-label" data-i18n="resumeFile"></span><strong data-i18n="downloadResume"></strong><span class="contact-arrow">↓</span></a>
+        <div class="contact-card email-card"><span class="contact-icon"><ion-icon name="mail-outline"></ion-icon></span><span class="contact-label" data-i18n="email"></span><div class="email-copy-row"><a href="#" data-profile="email-strong"></a><button class="copy-email" type="button" data-copy-email><ion-icon name="copy-outline"></ion-icon></button></div></div>
+        <div class="contact-card wechat-card" id="wechat-card"><span class="contact-icon"><ion-icon name="chatbubble-ellipses-outline"></ion-icon></span><span class="contact-label">WECHAT</span><strong data-i18n="wechatTitle"></strong><figure class="wechat-qr"><img src="" alt="WeChat QR code" id="wechat-qr" class="image-missing"><span data-i18n="wechatQrPending"></span></figure></div>
+        <div class="contact-card social-card"><span class="contact-icon"><ion-icon name="link-outline"></ion-icon></span><span class="contact-label">SOCIAL</span><div class="social-destinations" data-profile-links></div><small data-profile="name"></small></div>
       </section>
     </article>
 
@@ -128,11 +106,11 @@
       <section class="viewer-panel" role="dialog" aria-modal="true" aria-label="Project image viewer">
         <button class="viewer-close" type="button" data-viewer-close aria-label="Close">×</button>
         <div class="viewer-mode-switch" id="viewer-mode-switch" hidden>
-          <button class="active" type="button" data-viewer-mode="breakdown" data-i18n="breakdownMode" aria-pressed="true">项目详情</button>
-          <button type="button" data-viewer-mode="gallery" data-i18n="galleryMode" aria-pressed="false">图片浏览</button>
+          <button class="active" type="button" data-viewer-mode="breakdown" data-i18n="breakdownMode" aria-pressed="true"></button>
+          <button type="button" data-viewer-mode="gallery" data-i18n="galleryMode" aria-pressed="false"></button>
         </div>
         <div id="viewer-gallery">
-          <div class="viewer-stage"><img id="viewer-image" alt=""><video id="viewer-video" controls playsinline hidden></video><span class="viewer-image-pending" id="viewer-image-pending" data-i18n="viewerImagePending">作品图片待补</span><button class="viewer-prev" id="viewer-prev" type="button" aria-label="Previous image">‹</button><button class="viewer-next" id="viewer-next" type="button" aria-label="Next image">›</button><span class="viewer-counter" id="viewer-counter"></span></div>
+          <div class="viewer-stage"><img id="viewer-image" alt=""><video id="viewer-video" controls playsinline hidden></video><span class="viewer-image-pending" id="viewer-image-pending" data-i18n="viewerImagePending"></span><button class="viewer-prev" id="viewer-prev" type="button" aria-label="Previous image">‹</button><button class="viewer-next" id="viewer-next" type="button" aria-label="Next image">›</button><span class="viewer-counter" id="viewer-counter"></span></div>
           <div class="viewer-info"><span class="viewer-category" id="viewer-category"></span><h2 id="viewer-title"></h2><div class="viewer-thumbnails" id="viewer-thumbnails"></div></div>
         </div>
         <article class="viewer-breakdown" id="viewer-breakdown" hidden></article>
@@ -145,6 +123,7 @@
     </div>
   </div>
 </main>
+<script src="./assets/js/content.js"></script>
 <script src="./assets/js/icons.js"></script>
 <script src="./assets/js/projects.js"></script>
 <script src="./assets/js/script.js"></script>
