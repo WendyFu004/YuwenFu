@@ -111,3 +111,10 @@ body.ed-full .ed-tabs { justify-content: center; }
 .ed-toast.ok { border-color: #3f8f5a; }
 .ed-toast.err { border-color: #a04848; }
 .ed-toast.out { opacity: 0; transform: translateY(8px); }
+.ed-root [hidden] { display: none !important; }
+.ed-root .ed-icon { display: inline-grid; place-items: center; padding: 0; flex: none; }
+/* The preview is narrower while the drawer is open: give the skill rows the full width below the navbar. */
+@media (min-width: 1250px) {
+  body.ed-open:not(.ed-full) .skill-matrix { padding-top: 40px; }
+  body.ed-open:not(.ed-full) .skill-matrix .dual-skill-group { width: 100%; }
+}

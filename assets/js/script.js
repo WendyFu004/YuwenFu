@@ -79,6 +79,8 @@ function renderProfile() {
   $$('[data-profile="email"]').forEach(el => { el.textContent = p.email || ''; el.href = 'mailto:' + (p.email || ''); });
   $$('[data-profile="email-strong"]').forEach(el => { el.innerHTML = `<strong>${esc(p.email)}</strong>`; el.href = 'mailto:' + (p.email || ''); });
   document.getElementById('profile-monogram').textContent = p.monogram || '';
+  const background = p.background ? new URL(asset(p.background), location.href).href : '';
+  document.documentElement.style.setProperty('--site-bg', background ? `url("${background}")` : 'none');
   const photo = document.getElementById('profile-photo');
   photo.alt = p.name || '';
   setImage(photo, p.photo);

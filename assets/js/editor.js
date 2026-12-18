@@ -256,6 +256,7 @@
         bi(p, 'pageTitle', '浏览器标签页标题')),
       section('图片与文件',
         fileField(p, 'photo', '头像照片', { dir:'assets/images/profile' }),
+        fileField(p, 'background', '网页背景图片', { dir:'assets/images/background', hint:'建议用横向、偏暗的图片，宽度 1920 以上。清除后是纯深色背景。' }),
         fileField(p, 'wechatQr', '微信二维码', { dir:'assets/images/contact', hint:'清除后，联系页不显示微信卡片。' }),
         h('div', { class:'ed-grid' },
           fileField(biObject(p, 'resumePdf'), 'zh', '中文简历 PDF', { dir:'assets/resume', accept:'application/pdf' }),

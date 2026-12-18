@@ -16,7 +16,7 @@ ion-icon svg { width:100%; height:100%; display:block; }
 }
 
 body { position: relative; background: #080b0e; }
-body::before { content:""; position:fixed; inset:0; z-index:0; pointer-events:none; background:linear-gradient(90deg,#080b0eaa 0%,#080b0e88 46%,#080b0e66 100%),linear-gradient(0deg,#080b0e70,#080b0e40),url("../images/background/Background.png") center/cover no-repeat; }
+body::before { content:""; position:fixed; inset:0; z-index:0; pointer-events:none; background:linear-gradient(#080b0e26,#080b0e26),var(--site-bg, none) center/cover no-repeat; }
 main { position:relative; z-index:1; width:calc(100% - 24px); max-width:1280px; margin-left:auto; margin-right:auto; }
 ::selection { background: #7fe3d3; color: #07100f; }
 .sidebar, article { background: linear-gradient(145deg, #101519, #0b0f12); border-color: #273238; }
