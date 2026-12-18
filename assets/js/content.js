@@ -47,7 +47,7 @@ window.SITE_CONTENT = {
       "MaxScript",
       "JavaScript",
       "SQL",
-      "Java|",
+      "Java",
       "Vibe Coding"
     ],
     "specialties": [
