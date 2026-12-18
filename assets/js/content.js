@@ -36,6 +36,7 @@ window.SITE_CONTENT = {
       "Unreal"
     ],
     "programming": [
+      "HLSL",
       "Python",
       "C#",
       "C++",
