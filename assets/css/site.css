@@ -37,7 +37,6 @@ main { position:relative; z-index:1; width:calc(100% - 24px); max-width:1280px; 
 .info-content .name { margin-bottom: 9px; color:#f3f7f5; font-size: 28px; font-weight:600; letter-spacing: -.045em; line-height:1.1; }
 .info-content .name .sidebar-name-zh { display:block; color:#f3f7f5; font-size:1em; font-weight:600; }
 .info-content .name .sidebar-name-pinyin { display:block; margin-top:4px; color:#9aabaa; font-size:15px; font-weight:400; letter-spacing:0; }
-.lang-en .info-content .name .sidebar-name-zh { display:none; }
 .lang-en .info-content .name .sidebar-name-pinyin { margin-top:0; color:#f3f7f5; font-size:28px; font-weight:600; }
 .info-content .title { background: #182125; color: #bdebe1; font-size: 15px; font-weight:500; padding: 7px 11px; }
 .contact-title { font-size: 11px; }
@@ -455,4 +454,13 @@ body.viewer-open { overflow:hidden; }
 @media (min-width: 1250px) {
   .skill-matrix .dual-skill-group { width:calc(100% - 430px); }
   .skill-matrix .compact-skill-set + .compact-skill-set { padding-left:0;border-left:0; }
+}
+/* Additional software: a row between programming and specialties. */
+.skill-group[hidden] { display:none; }
+.skill-matrix .tools-group .skill-grid li { white-space:nowrap;padding-inline:8px; }
+@media (max-width: 560px) { .skill-matrix .tools-group { flex-direction:column;align-items:stretch;gap:6px; } .skill-matrix .tools-group .skill-group-title { border-right:0; } .skill-matrix .tools-group .skill-grid { flex:none; } }
+/* Phones: job title under the name, so it is never cut off. */
+@media (max-width: 767px) {
+  .sidebar .info-content { display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-width:0; }
+  .sidebar .info-content .title { margin:0;width:auto;max-width:100%;white-space:normal; }
 }

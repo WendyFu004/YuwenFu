@@ -394,7 +394,7 @@
 
   const UI_NAMES = {
     showContacts:'侧栏「联系方式」按钮（手机）', email:'「邮箱」标签', location:'「所在地」标签', downloadResume:'下载简历按钮', copyEmail:'复制邮箱提示', emailCopied:'复制成功提示',
-    navResume:'导航：履历', navPortfolio:'导航：作品集', navContact:'导航：联系', engines:'技能：引擎', programming:'技能：编程', specialties:'技能：专项', otherTools:'其他软件工具标题',
+    navResume:'导航：履历', navPortfolio:'导航：作品集', navContact:'导航：联系', engines:'技能：引擎', programming:'技能：编程', specialties:'技能：专项', otherTools:'技能：其他软件工具',
     experienceHeading:'工作经历标题', educationHeading:'教育经历标题', awardsHeading:'荣誉标题', present:'「至今」', portfolioTitle:'作品集大标题（可含 <span>/</span>）',
     publicWork:'个人作品标题', publicNote:'个人作品说明', all:'筛选：全部', ndaWork:'NDA 标题', contactTitle:'联系页标题', resumeFile:'简历卡片标签', wechatTitle:'微信卡片标题',
     wechatQrPending:'二维码占位文字', addProjectImage:'项目封面占位文字', breakdownBadge:'项目详情标记', galleryMode:'查看器：图片浏览', breakdownMode:'查看器：项目详情',
