@@ -17,6 +17,10 @@ window.SITE_CONTENT = {
       {
         "label": "ArtStation",
         "url": "https://wendyfu1.artstation.com/"
+      },
+      {
+        "label": "Linkedin",
+        "url": "https://www.linkedin.com/in/yuwen-fu-a6a16a240/"
       }
     ],
     "wechatQr": "assets/images/contact/wechat-qr.png",
@@ -43,7 +47,7 @@ window.SITE_CONTENT = {
       "MaxScript",
       "JavaScript",
       "SQL",
-      "Java",
+      "Java|",
       "Vibe Coding"
     ],
     "specialties": [
@@ -111,8 +115,8 @@ window.SITE_CONTENT = {
         "en": "Senior Technical Artist"
       },
       "company": "FOR HONOR · UBISOFT · MONTRÉAL",
-      "logo": "assets/images/experience/Ubisoft-Logo-White.png",
-      "image": "assets/images/experience/ForHonor.jpg",
+      "logo": "assets/images/experience/ubisoft-montreal-logo-dark-thumb-square--cm6ug.png",
+      "image": "assets/images/experience/fh-std-h-ckq54.avif",
       "imageCaption": "FOR HONOR",
       "bullets": {
         "zh": [
@@ -141,8 +145,8 @@ window.SITE_CONTENT = {
         "en": "Senior Technical Artist"
       },
       "company": "ROLLER CHAMPIONS · UBISOFT · MONTRÉAL",
-      "logo": "assets/images/experience/Ubisoft-Logo-White.png",
-      "image": "assets/images/experience/RollerChampion.jpg",
+      "logo": "assets/images/experience/ubisoft-montreal-logo-dark-thumb-square--cmb9t.png",
+      "image": "assets/images/experience/roller-champions-pc-ubisoft-connect-cove-ckb0c.jpg",
       "imageCaption": "ROLLER CHAMPIONS",
       "bullets": {
         "zh": [
