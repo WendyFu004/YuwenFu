@@ -13,7 +13,7 @@ window.SITE_CONTENT = {
     },
     "email": "fuyuwendy@gmail.com",
     "photo": "assets/images/profile/portrait.jpg",
-    "background": "assets/images/background/Background.webp",
+    "background": "assets/images/background/screenshot-1-dkg9o.png",
     "links": [
       {
         "label": "ArtStation",
