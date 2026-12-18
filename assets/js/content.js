@@ -236,37 +236,6 @@ window.SITE_CONTENT = {
     ],
     "projects": [
       {
-        "id": "unity-ai-ar-vr",
-        "number": "P01",
-        "folder": "01-unity-ai-ar-vr",
-        "category": "personal",
-        "tag": "UNITY · AI · AR · VR",
-        "title": {
-          "zh": "Unity 应用：AI 赛车、AR 与 VR 演示",
-          "en": "Unity Applications — AI Race, AR & VR Demos"
-        },
-        "intro": {
-          "zh": "游戏设计与编程练习，包括 AI 管理与 AI NPC 行为；基于 ARCore 的安卓 AR 应用，可在识别到的平面上生成 3D 物体并进行移动、旋转和缩放；基于 Oculus XR 插件的 VR 场景，支持用 VR 手部与模型交互、连续移动以及带目标预览的传送。",
-          "en": "Game design and programming including AI management and AI NPC behaviors; an Android AR app built with ARCore that spawns 3D objects on detected flat surfaces with move, rotate and scale manipulation; and a VR scene using the Oculus XR plugin with VR-hand interaction, continuous movement and destination-preview teleportation."
-        },
-        "cover": "",
-        "media": [],
-        "references": [
-          {
-            "label": "3D AI Race Demo",
-            "url": "https://drive.google.com/file/d/1zInK7OWcIODfY4pLpxi5t9i2F09PTjB0/view?usp=sharing"
-          },
-          {
-            "label": "AR Demo",
-            "url": "https://youtube.com/shorts/TuxqPowOQ20"
-          },
-          {
-            "label": "VR Demo",
-            "url": "https://youtu.be/XgzmbaefqVMx"
-          }
-        ]
-      },
-      {
         "id": "postgresql-logical-replication",
         "number": "N01",
         "folder": "02-postgresql-notes",
@@ -292,14 +261,14 @@ window.SITE_CONTENT = {
     ],
     "nda": [
       {
-        "image": "assets/images/experience/ForHonor.jpg",
+        "image": "assets/images/experience/fh-std-h-ct9ui.avif",
         "title": {
           "zh": "荣耀战魂",
           "en": "For Honor"
         }
       },
       {
-        "image": "assets/images/experience/RollerChampion.jpg",
+        "image": "assets/images/experience/roller-champions-pc-ubisoft-connect-cove-ctd56.jpg",
         "title": {
           "zh": "Roller Champions",
           "en": "Roller Champions"
