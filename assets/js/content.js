@@ -236,27 +236,22 @@ window.SITE_CONTENT = {
     ],
     "projects": [
       {
-        "id": "postgresql-logical-replication",
-        "number": "N01",
-        "folder": "02-postgresql-notes",
-        "category": "notes",
-        "tag": "POSTGRESQL · DATABASE · ARTICLE",
+        "id": "project-cumq3",
+        "number": "",
+        "folder": "project-cumq3",
+        "category": "personal",
+        "tag": "",
         "title": {
-          "zh": "PostgreSQL 逻辑复制：优势与搭建步骤",
-          "en": "PostgreSQL Logical Replication — Advantages & Setup"
+          "zh": "",
+          "en": ""
         },
         "intro": {
-          "zh": "在 Hornetlabs 实习期间撰写的技术文章，介绍 PostgreSQL 逻辑复制的优势，并逐步讲解搭建过程。（英文原文）",
-          "en": "A technical article written during my internship at Hornetlabs, covering the advantages of PostgreSQL logical replication and a step-by-step setup."
+          "zh": "",
+          "en": ""
         },
         "cover": "",
         "media": [],
-        "references": [
-          {
-            "label": "Read the article",
-            "url": "https://www.highgo.ca/2021/02/24/postgresql-logical-replication-advantage-and-step-by-step-set-up/"
-          }
-        ]
+        "references": []
       }
     ],
     "nda": [
