@@ -115,8 +115,8 @@ window.SITE_CONTENT = {
         "en": "Senior Technical Artist"
       },
       "company": "FOR HONOR · UBISOFT · MONTRÉAL",
-      "logo": "assets/images/experience/ubisoft-montreal-logo-dark-thumb-square--cm6ug.png",
-      "image": "assets/images/experience/fh-std-h-ckq54.avif",
+      "logo": "assets/images/experience/ubisoft-montreal-logo-dark-thumb-square--crp0k.png",
+      "image": "assets/images/experience/fh-std-h-crt4g.avif",
       "imageCaption": "FOR HONOR",
       "bullets": {
         "zh": [
@@ -145,8 +145,8 @@ window.SITE_CONTENT = {
         "en": "Senior Technical Artist"
       },
       "company": "ROLLER CHAMPIONS · UBISOFT · MONTRÉAL",
-      "logo": "assets/images/experience/ubisoft-montreal-logo-dark-thumb-square--cmb9t.png",
-      "image": "assets/images/experience/roller-champions-pc-ubisoft-connect-cove-ckb0c.jpg",
+      "logo": "assets/images/experience/ubisoft-montreal-logo-dark-thumb-square--cryvq.png",
+      "image": "assets/images/experience/roller-champions-pc-ubisoft-connect-cove-cs2j0.jpg",
       "imageCaption": "ROLLER CHAMPIONS",
       "bullets": {
         "zh": [
