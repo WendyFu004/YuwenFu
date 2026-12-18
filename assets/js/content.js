@@ -1,40 +1,114 @@
+/* Site content: edit with the editor (open the site with ?edit) or by hand. */
 window.SITE_CONTENT = {
   "profile": {
     "name": "Yuwen Fu",
-    "monogram": "YF",
-    "role": { "zh": "技术美术", "en": "Senior Technical Artist" },
-    "location": { "zh": "加拿大 · 蒙特利尔", "en": "Montréal, QC, Canada" },
+    "monogram": "Wendy",
+    "role": {
+      "zh": "技术美术",
+      "en": "Technical Artist"
+    },
+    "location": {
+      "zh": "加拿大 · 蒙特利尔",
+      "en": "Montréal, QC, Canada"
+    },
     "email": "fuyuwendy@gmail.com",
     "photo": "assets/images/profile/portrait.jpg",
     "links": [
-      { "label": "ArtStation", "url": "https://wendyfu1.artstation.com/" }
+      {
+        "label": "ArtStation",
+        "url": "https://wendyfu1.artstation.com/"
+      }
     ],
     "wechatQr": "assets/images/contact/wechat-qr.png",
-    "resumePdf": { "zh": "resume-zh.pdf", "en": "resume-en.pdf" },
-    "pageTitle": { "zh": "Yuwen Fu — 技术美术作品集", "en": "Yuwen Fu — Technical Artist" }
+    "resumePdf": {
+      "zh": "resume-zh.pdf",
+      "en": "resume-en.pdf"
+    },
+    "pageTitle": {
+      "zh": "Yuwen Fu — 技术美术作品集",
+      "en": "Yuwen Fu — Technical Artist"
+    }
   },
   "skills": {
-    "engines": ["Anvil", "Unity", "Unreal"],
-    "programming": ["Python", "C#", "C++", "C", "MaxScript", "JavaScript", "SQL", "Java"],
-    "specialties": [
-      { "zh": "角色管线", "en": "Character pipeline" },
-      { "zh": "资产验证", "en": "Asset validation" },
-      { "zh": "角色定制系统（MTX）", "en": "Customization system (MTX)" },
-      { "zh": "性能优化", "en": "Performance optimization" },
-      { "zh": "生产工具与脚本开发", "en": "Production tools & scripting" },
-      { "zh": "地图技术审查", "en": "Map technical review" },
-      { "zh": "引擎资产集成", "en": "Engine asset integration" },
-      { "zh": "技术文档", "en": "Technical documentation" },
-      { "zh": "培训与指导", "en": "Training & mentoring" },
-      { "zh": "跨部门协作", "en": "Cross-team collaboration" }
+    "engines": [
+      "Anvil",
+      "Unity",
+      "Unreal"
     ],
-    "tools": ["3ds Max", "Maya", "ZBrush", "Substance", "Photoshop", "Marvelous Designer", "Perforce", "Jira", "Miro", "OpenGL", "HTML / CSS", "Linux"]
+    "programming": [
+      "Python",
+      "C#",
+      "C++",
+      "MaxScript",
+      "JavaScript",
+      "SQL",
+      "Java|",
+      "Vibe Coding"
+    ],
+    "specialties": [
+      {
+        "zh": "角色管线",
+        "en": "Character pipeline"
+      },
+      {
+        "zh": "资产验证",
+        "en": "Asset validation"
+      },
+      {
+        "zh": "角色定制系统（MTX）",
+        "en": "Customization system (MTX)"
+      },
+      {
+        "zh": "性能优化",
+        "en": "Performance optimization"
+      },
+      {
+        "zh": "生产工具与脚本开发",
+        "en": "Production tools & scripting"
+      },
+      {
+        "zh": "地图技术审查",
+        "en": "Map technical review"
+      },
+      {
+        "zh": "引擎资产集成",
+        "en": "Engine asset integration"
+      },
+      {
+        "zh": "技术文档",
+        "en": "Technical documentation"
+      },
+      {
+        "zh": "培训与指导",
+        "en": "Training & mentoring"
+      },
+      {
+        "zh": "跨部门协作",
+        "en": "Cross-team collaboration"
+      }
+    ],
+    "tools": [
+      "3ds Max",
+      "Maya",
+      "ZBrush",
+      "Substance",
+      "Photoshop",
+      "Perforce",
+      "Jira",
+      "Miro",
+      "OpenGL",
+      "HTML / CSS",
+      "Linux"
+    ]
   },
   "experience": [
     {
       "start": "FEB 2023",
       "end": "",
-      "title": { "zh": "技术美术", "en": "Senior Technical Artist" },
+      "title": {
+        "zh": "技术美术",
+        "en": "Senior Technical Artist"
+      },
       "company": "FOR HONOR · UBISOFT · MONTRÉAL",
       "logo": "assets/images/experience/Ubisoft-Logo-White.png",
       "image": "assets/images/experience/ForHonor.jpg",
@@ -61,7 +135,10 @@ window.SITE_CONTENT = {
     {
       "start": "JUL 2022",
       "end": "FEB 2023",
-      "title": { "zh": "技术美术", "en": "Senior Technical Artist" },
+      "title": {
+        "zh": "技术美术",
+        "en": "Senior Technical Artist"
+      },
       "company": "ROLLER CHAMPIONS · UBISOFT · MONTRÉAL",
       "logo": "assets/images/experience/Ubisoft-Logo-White.png",
       "image": "assets/images/experience/RollerChampion.jpg",
@@ -80,7 +157,10 @@ window.SITE_CONTENT = {
     {
       "start": "JAN 2021",
       "end": "JUN 2021",
-      "title": { "zh": "初级软件工程师（实习）", "en": "Junior Software Engineer Intern" },
+      "title": {
+        "zh": "初级软件工程师（实习）",
+        "en": "Junior Software Engineer Intern"
+      },
       "company": "HORNETLABS TECHNOLOGY INC. · SURREY, BC",
       "logo": "",
       "image": "",
@@ -103,27 +183,51 @@ window.SITE_CONTENT = {
     {
       "start": "SEP 2017",
       "end": "MAY 2022",
-      "title": { "zh": "计算机科学学士 · 计算机游戏方向", "en": "Bachelor of Computer Science — Computer Games" },
+      "title": {
+        "zh": "计算机科学学士 · 计算机游戏方向",
+        "en": "Bachelor of Computer Science — Computer Games"
+      },
       "school": "CONCORDIA UNIVERSITY · MONTRÉAL, QC"
     },
     {
       "start": "JUN 2019",
       "end": "APR 2020",
-      "title": { "zh": "文凭 · 3D 高级计算机图形", "en": "Diploma — 3D Advanced Computer Graphics" },
+      "title": {
+        "zh": "文凭 · 3D 高级计算机图形",
+        "en": "Diploma — 3D Advanced Computer Graphics"
+      },
       "school": "THESTAR COLLEGE · MONTRÉAL, QC"
     }
   ],
   "awards": [
     {
-      "date": { "zh": "2021.03", "en": "MAR 2021" },
-      "title": { "zh": "育碧 Game Creators Odyssey 第一、二幕游戏证书", "en": "Ubisoft Game Creators Odyssey — Act 1 & 2 Game Certificate" }
+      "date": {
+        "zh": "2021.03",
+        "en": "MAR 2021"
+      },
+      "title": {
+        "zh": "育碧 Game Creators Odyssey 第一、二幕游戏证书",
+        "en": "Ubisoft Game Creators Odyssey — Act 1 & 2 Game Certificate"
+      }
     }
   ],
   "portfolio": {
     "eyebrow": "TECHNICAL ART · PIPELINES · TOOLS",
     "categories": [
-      { "id": "personal", "label": { "zh": "个人项目", "en": "Personal Projects" } },
-      { "id": "notes", "label": { "zh": "技术文章", "en": "Technical Notes" } }
+      {
+        "id": "personal",
+        "label": {
+          "zh": "个人项目",
+          "en": "Personal Projects"
+        }
+      },
+      {
+        "id": "notes",
+        "label": {
+          "zh": "技术文章",
+          "en": "Technical Notes"
+        }
+      }
     ],
     "projects": [
       {
@@ -132,7 +236,10 @@ window.SITE_CONTENT = {
         "folder": "01-unity-ai-ar-vr",
         "category": "personal",
         "tag": "UNITY · AI · AR · VR",
-        "title": { "zh": "Unity 应用：AI 赛车、AR 与 VR 演示", "en": "Unity Applications — AI Race, AR & VR Demos" },
+        "title": {
+          "zh": "Unity 应用：AI 赛车、AR 与 VR 演示",
+          "en": "Unity Applications — AI Race, AR & VR Demos"
+        },
         "intro": {
           "zh": "游戏设计与编程练习，包括 AI 管理与 AI NPC 行为；基于 ARCore 的安卓 AR 应用，可在识别到的平面上生成 3D 物体并进行移动、旋转和缩放；基于 Oculus XR 插件的 VR 场景，支持用 VR 手部与模型交互、连续移动以及带目标预览的传送。",
           "en": "Game design and programming including AI management and AI NPC behaviors; an Android AR app built with ARCore that spawns 3D objects on detected flat surfaces with move, rotate and scale manipulation; and a VR scene using the Oculus XR plugin with VR-hand interaction, continuous movement and destination-preview teleportation."
@@ -140,9 +247,18 @@ window.SITE_CONTENT = {
         "cover": "",
         "media": [],
         "references": [
-          { "label": "3D AI Race Demo", "url": "https://drive.google.com/file/d/1zInK7OWcIODfY4pLpxi5t9i2F09PTjB0/view?usp=sharing" },
-          { "label": "AR Demo", "url": "https://youtube.com/shorts/TuxqPowOQ20" },
-          { "label": "VR Demo", "url": "https://youtu.be/XgzmbaefqVMx" }
+          {
+            "label": "3D AI Race Demo",
+            "url": "https://drive.google.com/file/d/1zInK7OWcIODfY4pLpxi5t9i2F09PTjB0/view?usp=sharing"
+          },
+          {
+            "label": "AR Demo",
+            "url": "https://youtube.com/shorts/TuxqPowOQ20"
+          },
+          {
+            "label": "VR Demo",
+            "url": "https://youtu.be/XgzmbaefqVMx"
+          }
         ]
       },
       {
@@ -151,7 +267,10 @@ window.SITE_CONTENT = {
         "folder": "02-postgresql-notes",
         "category": "notes",
         "tag": "POSTGRESQL · DATABASE · ARTICLE",
-        "title": { "zh": "PostgreSQL 逻辑复制：优势与搭建步骤", "en": "PostgreSQL Logical Replication — Advantages & Setup" },
+        "title": {
+          "zh": "PostgreSQL 逻辑复制：优势与搭建步骤",
+          "en": "PostgreSQL Logical Replication — Advantages & Setup"
+        },
         "intro": {
           "zh": "在 Hornetlabs 实习期间撰写的技术文章，介绍 PostgreSQL 逻辑复制的优势，并逐步讲解搭建过程。（英文原文）",
           "en": "A technical article written during my internship at Hornetlabs, covering the advantages of PostgreSQL logical replication and a step-by-step setup."
@@ -159,33 +278,102 @@ window.SITE_CONTENT = {
         "cover": "",
         "media": [],
         "references": [
-          { "label": "Read the article", "url": "https://www.highgo.ca/2021/02/24/postgresql-logical-replication-advantage-and-step-by-step-set-up/" }
+          {
+            "label": "Read the article",
+            "url": "https://www.highgo.ca/2021/02/24/postgresql-logical-replication-advantage-and-step-by-step-set-up/"
+          }
         ]
       }
     ],
     "nda": [
-      { "image": "assets/images/experience/ForHonor.jpg", "title": { "zh": "荣耀战魂", "en": "For Honor" } },
-      { "image": "assets/images/experience/RollerChampion.jpg", "title": { "zh": "Roller Champions", "en": "Roller Champions" } }
+      {
+        "image": "assets/images/experience/ForHonor.jpg",
+        "title": {
+          "zh": "荣耀战魂",
+          "en": "For Honor"
+        }
+      },
+      {
+        "image": "assets/images/experience/RollerChampion.jpg",
+        "title": {
+          "zh": "Roller Champions",
+          "en": "Roller Champions"
+        }
+      }
     ]
   },
   "ui": {
     "zh": {
-      "showContacts": "联系方式", "email": "邮箱", "location": "所在地", "downloadResume": "下载简历 PDF", "copyEmail": "复制邮箱", "emailCopied": "已复制",
-      "navResume": "履历", "navPortfolio": "作品集", "navContact": "联系",
-      "engines": "引擎", "programming": "编程", "specialties": "专项技能", "otherTools": "其他软件工具",
-      "experienceHeading": "工作经历", "educationHeading": "教育经历", "awardsHeading": "荣誉与认证", "present": "至今",
-      "portfolioTitle": "作品集 <span>/</span> Portfolio", "publicWork": "个人作品", "publicNote": "技术美术 · 个人项目 · 技术文章", "all": "全部", "ndaWork": "NDA 项目",
-      "contactTitle": "联系与资料", "resumeFile": "简历文件", "wechatTitle": "微信二维码", "wechatQrPending": "二维码图片待补",
-      "addProjectImage": "放入项目图片", "breakdownBadge": "项目详情", "galleryMode": "图片浏览", "breakdownMode": "项目详情", "viewerImagePending": "作品图片待补", "imageNumber": "图片", "previousImage": "上一张", "nextImage": "下一张"
+      "showContacts": "联系方式",
+      "email": "邮箱",
+      "location": "所在地",
+      "downloadResume": "下载简历 PDF",
+      "copyEmail": "复制邮箱",
+      "emailCopied": "已复制",
+      "navResume": "履历",
+      "navPortfolio": "作品集",
+      "navContact": "联系",
+      "engines": "引擎",
+      "programming": "编程",
+      "specialties": "专项技能",
+      "otherTools": "其他软件工具",
+      "experienceHeading": "工作经历",
+      "educationHeading": "教育经历",
+      "awardsHeading": "荣誉与认证",
+      "present": "至今",
+      "portfolioTitle": "作品集 <span>/</span> Portfolio",
+      "publicWork": "个人作品",
+      "publicNote": "技术美术 · 个人项目 · 技术文章",
+      "all": "全部",
+      "ndaWork": "NDA 项目",
+      "contactTitle": "联系与资料",
+      "resumeFile": "简历文件",
+      "wechatTitle": "微信二维码",
+      "wechatQrPending": "二维码图片待补",
+      "addProjectImage": "放入项目图片",
+      "breakdownBadge": "项目详情",
+      "galleryMode": "图片浏览",
+      "breakdownMode": "项目详情",
+      "viewerImagePending": "作品图片待补",
+      "imageNumber": "图片",
+      "previousImage": "上一张",
+      "nextImage": "下一张"
     },
     "en": {
-      "showContacts": "Show Contacts", "email": "Email", "location": "Location", "downloadResume": "Download Resume", "copyEmail": "Copy email", "emailCopied": "Copied",
-      "navResume": "Resume", "navPortfolio": "Portfolio", "navContact": "Contact",
-      "engines": "Engines", "programming": "Programming", "specialties": "Specialties", "otherTools": "Additional software",
-      "experienceHeading": "Experience", "educationHeading": "Education", "awardsHeading": "Awards & Certifications", "present": "Present",
-      "portfolioTitle": "Portfolio <span>/</span> Selected Work", "publicWork": "Personal Work", "publicNote": "Technical Art · Personal Projects · Technical Notes", "all": "All", "ndaWork": "NDA Projects",
-      "contactTitle": "Contact & Downloads", "resumeFile": "Resume file", "wechatTitle": "WeChat QR code", "wechatQrPending": "QR image to be added",
-      "addProjectImage": "ADD PROJECT IMAGE", "breakdownBadge": "PROJECT DETAILS", "galleryMode": "Gallery", "breakdownMode": "Project Details", "viewerImagePending": "Artwork image to be added", "imageNumber": "IMAGE", "previousImage": "Previous image", "nextImage": "Next image"
+      "showContacts": "Show Contacts",
+      "email": "Email",
+      "location": "Location",
+      "downloadResume": "Download Resume",
+      "copyEmail": "Copy email",
+      "emailCopied": "Copied",
+      "navResume": "Resume",
+      "navPortfolio": "Portfolio",
+      "navContact": "Contact",
+      "engines": "Engines",
+      "programming": "Programming",
+      "specialties": "Specialties",
+      "otherTools": "Additional software",
+      "experienceHeading": "Experience",
+      "educationHeading": "Education",
+      "awardsHeading": "Awards & Certifications",
+      "present": "Present",
+      "portfolioTitle": "Portfolio <span>/</span> Selected Work",
+      "publicWork": "Personal Work",
+      "publicNote": "Technical Art · Personal Projects · Technical Notes",
+      "all": "All",
+      "ndaWork": "NDA Projects",
+      "contactTitle": "Contact & Downloads",
+      "resumeFile": "Resume file",
+      "wechatTitle": "WeChat QR code",
+      "wechatQrPending": "QR image to be added",
+      "addProjectImage": "ADD PROJECT IMAGE",
+      "breakdownBadge": "PROJECT DETAILS",
+      "galleryMode": "Gallery",
+      "breakdownMode": "Project Details",
+      "viewerImagePending": "Artwork image to be added",
+      "imageNumber": "IMAGE",
+      "previousImage": "Previous image",
+      "nextImage": "Next image"
     }
   }
 };
